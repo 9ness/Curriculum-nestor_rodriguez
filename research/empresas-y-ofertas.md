@@ -172,3 +172,5 @@ Filtros: 100 % teletrabajo en España, sin inglés hablado, empresas que usan IA
   - knowmad Java Software Architect & AI y knowmad AI Architect (piden experiencia formal de arquitecto, 5 años, K8s e IaC).
 
 **Búsqueda extra 17/11/2026 (IA, empleado o autónomo, jornada completa):** solo 4 pasaron el filtro y ninguna publica salario. Aplicada Maisa. Descartadas: Experience IT · Python IA & Agentes y Baoss · Consultor IA (consultoras, outsourcing); Enerwise · Desarrollador IA freelance (empresa sin verificar, remoto no confirmado).
+
+**Respuestas a 26/11/2026:** The White Team descarta tras revisar el CV (26/11). El correo a careers@paradigmadigital.com rebotó definitivamente (19/11): hay que aplicar en Personio a mano. Seedtag y Maisa: solo el acuse automático.

@@ -174,3 +174,5 @@ Filtros: 100 % teletrabajo en España, sin inglés hablado, empresas que usan IA
 **Búsqueda extra 17/11/2026 (IA, empleado o autónomo, jornada completa):** solo 4 pasaron el filtro y ninguna publica salario. Aplicada Maisa. Descartadas: Experience IT · Python IA & Agentes y Baoss · Consultor IA (consultoras, outsourcing); Enerwise · Desarrollador IA freelance (empresa sin verificar, remoto no confirmado).
 
 **Respuestas a 26/11/2026:** The White Team descarta tras revisar el CV (26/11). El correo a careers@paradigmadigital.com rebotó definitivamente (19/11): hay que aplicar en Personio a mano. Seedtag y Maisa: solo el acuse automático.
+
+**Búsqueda 26/11/2026:** casi todo lo que sale en buscadores está cerrado (404/410). Aplicada Orbitant · AI Engineer (https://orbitant.factorial.es/job_posting/ai-engineer-300329, 40-60k, 100 % remoto España, formulario Factorial; 52k en la carta; pide RAG, LangGraph y Langfuse). Cerradas: Q Tech Senior Java Engineer (60-75k) y Boycor Backend con IA. Descartadas: Panel Sistemas (consultora, sin IA), EverAI (Python/fine-tuning, contenido +18), Docplanner, Deepdots y Tucuvi (inglés), Grupo Hasten (consultora, sin IA).
